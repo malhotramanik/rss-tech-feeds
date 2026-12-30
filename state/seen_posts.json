@@ -2,7 +2,7 @@
   "Netflix Tech Blog": "https://medium.com/p/3c697eeed4e4",
   "Meta Engineering": "https://engineering.fb.com/?p=25429",
   "Cloudflare Blog": "01MAJ6J2FRJKHAMR2R7EGAATC3",
-  "GitHub Engineering": "https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+  "GitHub Engineering": "https://github.blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
   "Etsy Code as Craft": "https://www.etsy.com/codeascraft/how-etsy-uses-llms-to-improve-search-relevance?utm_source=OpenGraph&utm_medium=PageTools&utm_campaign=Share",
   "Medium Engineering": "https://medium.com/p/bd7ed791be14",
   "Stripe Engineering": "https://stripe.com/blog/introducing-stripe-vault",
@@ -10,5 +10,5 @@
   "Slack Engineering": "https://slack.engineering/?p=17945",
   "Zepto Blog": "https://medium.com/p/aac167dd07b9",
   "Arpit Bhayani": "https://arpitbhayani.me/blogs/compiling-an-sop-into-a-3b-model",
-  "Android Developers Blog": "tag:developer.android.com,2026-12-17:/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026"
+  "Android Developers Blog": "tag:developer.android.com,2026-12-29:/blog/posts/securing-androids-network-connections-for-the-quantum-era"
 }
